@@ -14,7 +14,7 @@ include = ["/src", "/examples", "/README.md", "/CHANGELOG.md", "/LICENSE", "/NOT
 
 [dependencies]
 # Exact version: Codec corrections depend on this encoder's output byte for byte.
-zstd-codec = "=0.11.4"
+zstd-codec = "=0.11.5"
 
 [dev-dependencies]
 # libzstd writes the reference frames the tests check the native encoders against.

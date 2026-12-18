@@ -63,7 +63,7 @@ and compare the output of `inflate` with the frame before discarding it.
 
 Keep the exact content and a compatible build. `profile` reads the predictor from
 corrections. `inflate` needs identical predictions, so the crate pins `zstd-codec` to
-0.11.4. `inflate` accepts only format version 1 and at most 1 GiB of decoded corrections.
+0.11.5. `inflate` accepts only format version 1 and at most 1 GiB of decoded corrections.
 Verify stored data independently.
 
 ## Measurements

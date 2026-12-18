@@ -82,9 +82,9 @@ dependencies = [
 
 [[package]]
 name = "zstd-codec"
-version = "0.11.4"
+version = "0.11.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d55b06ce0e49accf9729edf55c7ca2bbfc941096aa1e4d3c1f57b4835e4fc552"
+checksum = "5cdce6bf1a26161407ed6a060ff42dca7688a42192216af106e3e8d23ed9ea61"
 
 [[package]]
 name = "zstd-reflate"
