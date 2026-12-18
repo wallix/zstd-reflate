@@ -1,0 +1,33 @@
+[package]
+name = "zstd-reflate"
+description = "Rebuild exact Zstandard frames from decoded content and corrections"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+repository = "https://github.com/wallix/zstd-reflate"
+authors = ["Vincent Vanackere <vvanackere@wallix.com>"]
+keywords = ["zstd", "zstandard", "compression", "deduplication", "reproducible"]
+categories = ["compression"]
+# Ship the library, its examples and test fixtures; leave out repository tooling.
+include = ["/src", "/examples", "/README.md", "/CHANGELOG.md", "/LICENSE", "/NOTICE"]
+
+[dependencies]
+# Exact version: Codec corrections depend on this encoder's output byte for byte.
+zstd-codec = "=0.11.4"
+
+[dev-dependencies]
+# libzstd writes the reference frames the tests check the native encoders against.
+zstd = { version = "0.14", features = ["zstdmt"] }
+
+# Tests run the parsers over megabytes; unoptimized they take minutes.
+[profile.test]
+opt-level = 3
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
+panic = "warn"
